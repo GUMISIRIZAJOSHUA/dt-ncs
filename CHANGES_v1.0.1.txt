@@ -1,0 +1,1 @@
+v1.0.1: B3 results regenerated after end-of-shift patch; paired comparisons rebuilt (Holm-120); B1, B2, B3a and B3b unchanged.

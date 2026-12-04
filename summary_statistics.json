@@ -1,0 +1,142 @@
+{
+  "completed_tasks": {
+    "B3": {
+      "mean": 1073.7,
+      "standard_deviation": 38.26599282517771,
+      "standard_error": 6.9863824852268905,
+      "ci_lower": 1059.4112434499373,
+      "ci_upper": 1087.9887565500628,
+      "n": 30
+    }
+  },
+  "throughput_tasks_per_hour": {
+    "B3": {
+      "mean": 134.2125,
+      "standard_deviation": 4.783249103147214,
+      "standard_error": 0.8732978106533613,
+      "ci_lower": 132.42640543124216,
+      "ci_upper": 135.99859456875785,
+      "n": 30
+    }
+  },
+  "makespan_s": {
+    "B3": {
+      "mean": 28784.055533061022,
+      "standard_deviation": 13.971663816857086,
+      "standard_error": 2.5508651461237846,
+      "ci_lower": 28778.838428051087,
+      "ci_upper": 28789.272638070957,
+      "n": 30
+    }
+  },
+  "total_energy_kj": {
+    "B3": {
+      "mean": 51487.08333333333,
+      "standard_deviation": 3792.82733018644,
+      "standard_error": 692.4723618217361,
+      "ci_lower": 50070.818332577874,
+      "ci_upper": 52903.34833408878,
+      "n": 30
+    }
+  },
+  "energy_per_task_kj": {
+    "B3": {
+      "mean": 47.890756951855934,
+      "standard_deviation": 1.8067739703345784,
+      "standard_error": 0.3298702866218061,
+      "ci_lower": 47.216096463598205,
+      "ci_upper": 48.56541744011366,
+      "n": 30
+    }
+  },
+  "expected_defects": {
+    "B3": {
+      "mean": 18.859666666666666,
+      "standard_deviation": 1.7930764226522147,
+      "standard_error": 0.3273694680057617,
+      "ci_lower": 18.190120926772067,
+      "ci_upper": 19.529212406561264,
+      "n": 30
+    }
+  },
+  "defect_rate": {
+    "B3": {
+      "mean": 0.01752948370369833,
+      "standard_deviation": 0.001034723621678701,
+      "standard_error": 0.00018891382279228867,
+      "ci_lower": 0.017143111553514938,
+      "ci_upper": 0.017915855853881724,
+      "n": 30
+    }
+  },
+  "final_fatigue": {
+    "B3": {
+      "mean": 0.3875445512694314,
+      "standard_deviation": 0.00902048534569952,
+      "standard_error": 0.0016469077678281376,
+      "ci_lower": 0.38417624668481065,
+      "ci_upper": 0.3909128558540521,
+      "n": 30
+    }
+  },
+  "final_ergonomic_risk": {
+    "B3": {
+      "mean": 0.25190395832513046,
+      "standard_deviation": 0.005863315474704689,
+      "standard_error": 0.0010704900490882898,
+      "ci_lower": 0.24971456034512698,
+      "ci_upper": 0.2540933563051339,
+      "n": 30
+    }
+  },
+  "safety_violations": {
+    "B3": {
+      "mean": 0.0,
+      "standard_deviation": 0.0,
+      "standard_error": 0.0,
+      "ci_lower": 0.0,
+      "ci_upper": 0.0,
+      "n": 30
+    }
+  },
+  "veto_events": {
+    "B3": {
+      "mean": 1414216.9333333333,
+      "standard_deviation": 11775.046124613764,
+      "standard_error": 2149.819459371582,
+      "ci_lower": 1409820.058849793,
+      "ci_upper": 1418613.8078168738,
+      "n": 30
+    }
+  },
+  "well_being_score": {
+    "B3": {
+      "mean": 0.666711685908289,
+      "standard_deviation": 0.007757617397301588,
+      "standard_error": 0.0014163406803321987,
+      "ci_lower": 0.6638149439655152,
+      "ci_upper": 0.6696084278510628,
+      "n": 30
+    }
+  },
+  "sustainability_score": {
+    "B3": {
+      "mean": 0.3614565739752542,
+      "standard_deviation": 0.02409031960446105,
+      "standard_error": 0.004398270488290749,
+      "ci_lower": 0.3524611007984845,
+      "ci_upper": 0.37045204715202396,
+      "n": 30
+    }
+  },
+  "overall_score": {
+    "B3": {
+      "mean": 0.7188513014573297,
+      "standard_deviation": 0.00916290228384199,
+      "standard_error": 0.0016729094243586207,
+      "ci_lower": 0.7154298175140282,
+      "ci_upper": 0.7222727854006311,
+      "n": 30
+    }
+  }
+}
